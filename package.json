@@ -17,6 +17,6 @@
     "turbo": "^2.11.13"
   },
   "overrides": {
-    "cross-spawn": "7.1.0"
+    "cross-spawn": "8.0.0"
   }
 }
